@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div>
+      <h1>My Image Gallery</h1>
+      <p>Explore the beauty of nature</p>
+    </div>
+    <button id="themeBtn" type="button">Dark mode</button>
+  </header>
+
+  <main>
+    <div class="toolbar">
+      <div id="filters" class="filters"></div>
+      <input type="search" id="search" placeholder="Search photos" aria-label="Search photos">
+      <select id="sort" aria-label="Sort photos">
+        <option value="default">Original order</option>
+        <option value="az">Title A to Z</option>
+        <option value="za">Title Z to A</option>
+      </select>
+      <label class="upload">Add photos
+        <input type="file" id="upload" accept="image/*" multiple>
+      </label>
+    </div>
+
+    <section id="gallery" class="gallery"></section>
+    <p id="empty" hidden>No photos match. Try another search or filter.</p>
+  </main>
+
+  <dialog id="lightbox" aria-label="Photo viewer">
+    <div class="bar">
+      <span id="caption" aria-live="polite"></span>
+      <button id="playBtn" type="button">Play slideshow</button>
+      <button id="zoomBtn" type="button">Zoom in</button>
+      <button id="favBtn" type="button">Add to favorites</button>
+      <button id="downloadBtn" type="button">Download</button>
+      <button id="closeBtn" type="button">Close</button>
+    </div>
+    <div class="stage">
+      <button id="prevBtn" type="button" aria-label="Previous photo">&#10094;</button>
+      <div class="frame"><img id="lightboxImage" src="" alt=""></div>
+      <button id="nextBtn" type="button" aria-label="Next photo">&#10095;</button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
